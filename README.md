@@ -30,6 +30,7 @@ By default, history is stored locally under the user's application data director
 
 - No cloud sync, telemetry, or upload.
 - File records store path, name, size, and mtime metadata only.
+- `clip-ring list` shortens file paths longer than 64 characters in the display only. Use `clip-ring list --full-paths` to see the original paths.
 - Text that looks like an API key, token, password, or long secret is blocked by default.
 - Image records are local cache files and can be cleared.
 
